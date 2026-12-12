@@ -18,7 +18,7 @@ Installed copies update themselves automatically.
 
 ## License
 Trackam is free to use for personal and business purposes. It is proprietary software by
-Peychiova Design; redistribution, modification and resale are not permitted. The full terms
+Peychinova Design; redistribution, modification and resale are not permitted. The full terms
 are shown in the installer.
 
 ## Privacy
